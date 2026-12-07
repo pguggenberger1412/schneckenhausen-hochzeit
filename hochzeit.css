@@ -124,7 +124,8 @@ body.page-hochzeit {
 }
 
 .page-hochzeit .card + .card {
-    border-top: 1px solid #e5ebe5;
+    border-top: 2px solid #dfe8df;
+    padding-top: clamp(32px, 6vw, 44px);
 }
 
 .page-hochzeit .card h2 {
@@ -296,6 +297,13 @@ body.page-hochzeit {
     color: #6b4d21;
     font-size: 0.82rem;
     font-weight: 700;
+}
+
+.chapter-intro {
+    max-width: 56ch;
+    margin: -4px 0 18px;
+    color: #626b63;
+    line-height: 1.6;
 }
 
 .travel-details {
