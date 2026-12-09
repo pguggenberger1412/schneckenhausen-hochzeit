@@ -3,6 +3,11 @@ body.page-hochzeit {
     position: relative;
     isolation: isolate;
     background-color: #f6f5ef;
+    /* Eucalyptus pattern by Linnaea Mallette, CC0: https://www.publicdomainpictures.net/en/view-image.php?image=751227&picture=eucalyptus-leaves-pattern */
+    background-image: linear-gradient(rgba(246, 245, 239, 0.84), rgba(246, 245, 239, 0.84)), url('assets/eucalyptus-pattern.jpg');
+    background-position: center, center top;
+    background-size: auto, 880px 880px;
+    background-repeat: no-repeat, repeat;
 }
 
 body.page-hochzeit::before {
