@@ -499,6 +499,13 @@ body.page-hochzeit::before {
     }
 }
 
+@media (min-width: 1100px) {
+    body.page-hochzeit::before {
+        background-position: center, 10% 96%;
+        background-size: cover, 105% auto;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .button,
     .calendar-link {
