@@ -14,8 +14,29 @@ body.page-hochzeit::after {
     background-size: cover;
     background-repeat: no-repeat;
     /* CC0 photo by sebasvp: https://wordpress.org/photos/photo/48869e4f1d/ */
+    transform: scale(0.92);
+    transform-origin: center;
     content: '';
     pointer-events: none;
+}
+
+@supports (animation-timeline: scroll(root)) {
+    @media (prefers-reduced-motion: no-preference) {
+        body.page-hochzeit::after {
+            animation: eucalyptus-parallax 1s linear both;
+            animation-timeline: scroll(root);
+        }
+
+        @keyframes eucalyptus-parallax {
+            from {
+                transform: scale(0.92) translateY(0);
+            }
+
+            to {
+                transform: scale(0.92) translateY(-48px);
+            }
+        }
+    }
 }
 
 body.page-hochzeit::before {
