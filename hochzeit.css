@@ -3,11 +3,19 @@ body.page-hochzeit {
     position: relative;
     isolation: isolate;
     background-color: #f6f5ef;
-    /* Eucalyptus pattern by Linnaea Mallette, CC0: https://www.publicdomainpictures.net/en/view-image.php?image=751227&picture=eucalyptus-leaves-pattern */
-    background-image: linear-gradient(rgba(246, 245, 239, 0.84), rgba(246, 245, 239, 0.84)), url('assets/eucalyptus-pattern.jpg');
-    background-position: center, center top;
-    background-size: auto, 880px 880px;
-    background-repeat: no-repeat, repeat;
+}
+
+body.page-hochzeit::after {
+    position: fixed;
+    z-index: -2;
+    inset: 0;
+    background-image: linear-gradient(rgba(246, 245, 239, 0.76), rgba(246, 245, 239, 0.76)), url('assets/eucalyptus-closeup.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* CC0 photo by sebasvp: https://wordpress.org/photos/photo/48869e4f1d/ */
+    content: '';
+    pointer-events: none;
 }
 
 body.page-hochzeit::before {
