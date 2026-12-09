@@ -483,7 +483,15 @@ body.page-hochzeit::before {
 
 @media (min-width: 768px) {
     body.page-hochzeit::before {
-        height: clamp(400px, 50svh, 520px);
+        height: clamp(580px, 68svh, 780px);
+    }
+
+    .page-hochzeit .page-title {
+        display: flex;
+        min-height: clamp(480px, 58svh, 660px);
+        flex-direction: column;
+        justify-content: center;
+        margin: 0 0 36px;
     }
 }
 
