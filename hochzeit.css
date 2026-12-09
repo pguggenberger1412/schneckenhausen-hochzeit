@@ -14,8 +14,6 @@ body.page-hochzeit::after {
     background-size: cover;
     background-repeat: no-repeat;
     /* CC0 photo by sebasvp: https://wordpress.org/photos/photo/48869e4f1d/ */
-    transform: scale(0.92);
-    transform-origin: center;
     content: '';
     pointer-events: none;
 }
@@ -29,11 +27,11 @@ body.page-hochzeit::after {
 
         @keyframes eucalyptus-parallax {
             from {
-                transform: scale(0.92) translateY(0);
+                background-position: 48% 48%;
             }
 
             to {
-                transform: scale(0.92) translateY(-48px);
+                background-position: 52% 52%;
             }
         }
     }
