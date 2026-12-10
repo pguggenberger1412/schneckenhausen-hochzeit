@@ -11,7 +11,7 @@ body.page-hochzeit::before {
     inset: 0 0 auto;
     height: clamp(380px, 52svh, 500px);
     background-color: #f6f5ef;
-    background-image: linear-gradient(to bottom, transparent 52%, #f6f5ef 100%), linear-gradient(rgba(24, 37, 29, 0.4), rgba(24, 37, 29, 0.4)), url('assets/bg.webp');
+    background-image: linear-gradient(to bottom, transparent 76%, #f6f5ef 100%), linear-gradient(rgba(24, 37, 29, 0.4), rgba(24, 37, 29, 0.4)), url('assets/bg.webp');
     background-position: center, center, center 100%;
     background-size: cover;
     background-repeat: no-repeat;
