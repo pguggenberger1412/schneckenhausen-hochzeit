@@ -11,12 +11,10 @@ body.page-hochzeit::before {
     inset: 0 0 auto;
     height: clamp(380px, 52svh, 500px);
     background-color: #f6f5ef;
-    background-image: linear-gradient(180deg, rgba(24, 37, 29, 0.44) 0%, rgba(24, 37, 29, 0.3) 84%, rgba(24, 37, 29, 0.16) 96%, #f6f5ef 100%), url('assets/bg.webp');
+    background-image: linear-gradient(180deg, rgba(24, 37, 29, 0.44) 0%, rgba(24, 37, 29, 0.32) 58%, rgba(246, 245, 239, 0.15) 72%, rgba(246, 245, 239, 0.76) 88%, #f6f5ef 100%), url('assets/bg.webp');
     background-position: center, center 100%;
     background-size: cover;
     background-repeat: no-repeat;
-    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
     content: '';
 }
 
@@ -522,8 +520,6 @@ body.page-hochzeit::before {
         height: clamp(620px, 72svh, 840px);
         background-position: center, center 96%;
         background-size: cover;
-        -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
-        mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
     }
 
     .page-hochzeit .page-title {
